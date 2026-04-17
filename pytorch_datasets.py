@@ -3,7 +3,6 @@ from torch.utils.data import Dataset, DataLoader
 from skimage import io, transform
 import os
 import numpy as np
-import lmdb
 import cv2
 import random
 from PIL import Image, ImageOps

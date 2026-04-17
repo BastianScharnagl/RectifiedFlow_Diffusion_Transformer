@@ -79,8 +79,8 @@ def train(config, workdir):
   # Build data iterators
   train_ds, eval_ds = datasets.get_pytorch_dataset(config)
 
-  train_ds_loader = torch.utils.data.DataLoader(train_ds, batch_size=config.training.batch_size, shuffle=True, drop_last=True, num_workers=4)
-  eval_ds_loader = torch.utils.data.DataLoader(eval_ds, batch_size=config.training.batch_size, shuffle=True, drop_last=True, num_workers=4)
+  train_ds_loader = torch.utils.data.DataLoader(train_ds, batch_size=config.training.batch_size, shuffle=True, drop_last=True, num_workers=0)
+  eval_ds_loader = torch.utils.data.DataLoader(eval_ds, batch_size=config.training.batch_size, shuffle=True, drop_last=True, num_workers=0)
 
   # Create data normalizer and its inverse
   scaler = datasets.get_data_scaler(config)

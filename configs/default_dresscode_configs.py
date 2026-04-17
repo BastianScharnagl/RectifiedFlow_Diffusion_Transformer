@@ -6,8 +6,8 @@ def get_default_configs():
   config = ml_collections.ConfigDict()
   # training
   config.training = training = ml_collections.ConfigDict()
-  config.training.batch_size = 1#128
-  config.training.data_dir = '/mnt/d/Dataset/DressCode_full/upper_body'
+  config.training.batch_size = 8
+  config.training.data_dir = '/home/jovyan/datasets/DressCode/upper_body'
 
   training.n_iters = 1300001
   training.snapshot_freq = 50000
